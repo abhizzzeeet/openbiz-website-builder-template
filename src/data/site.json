@@ -1,0 +1,129 @@
+{
+  "brand": {
+    "name": "Openbiz Studio",
+    "tagline": "Crafting standout business websites"
+  },
+  "theme": {
+    "fontHeading": "Fraunces",
+    "fontBody": "Manrope",
+    "primary": "#1B2A3A",
+    "accent": "#E0B341",
+    "background": "#F6F2EA",
+    "surface": "#FFFFFF",
+    "muted": "#6B7280"
+  },
+  "nav": [
+    { "label": "Home", "path": "/" },
+    { "label": "Blog", "path": "/blog" }
+  ],
+  "home": {
+    "hero": {
+      "eyebrow": "Local business launchpad",
+      "title": "A beautiful landing page for every business story",
+      "subtitle": "Turn visitors into loyal customers with a polished online presence built around your brand and services.",
+      "ctaText": "Book a free consult",
+      "ctaLink": "#contact",
+      "secondaryText": "See sample work",
+      "secondaryLink": "/blog",
+      "stat": { "label": "Avg. launch time", "value": "48 hours" },
+      "highlights": ["SEO-ready", "Mobile-first", "Easy updates"]
+    },
+    "sections": [
+      {
+        "type": "features",
+        "title": "Designed to convert",
+        "subtitle": "Everything you need to turn traffic into booked calls and store visits.",
+        "items": [
+          { "title": "Instant credibility", "text": "Showcase services, pricing, and social proof in a polished layout." },
+          { "title": "Local visibility", "text": "Built with SEO fundamentals and location-focused copy blocks." },
+          { "title": "Conversion focus", "text": "Clear calls to action for appointments, quotes, and contact." }
+        ]
+      },
+      {
+        "type": "stats",
+        "title": "Proven business lift",
+        "subtitle": "Real outcomes from businesses that upgraded their web presence.",
+        "items": [
+          { "label": "Higher inquiries", "value": "+34%" },
+          { "label": "Faster page loads", "value": "1.2s" },
+          { "label": "Better Google rank", "value": "Top 3" }
+        ]
+      },
+      {
+        "type": "testimonials",
+        "title": "Owners love the results",
+        "subtitle": "Short quotes from service businesses and shops.",
+        "items": [
+          { "name": "Rhea Kapoor", "role": "Cafe Owner", "quote": "Our bookings doubled in two weeks. The site feels premium and easy to update." },
+          { "name": "Arun Iyer", "role": "Fitness Studio", "quote": "The new layout tells our story perfectly and brings in more trial requests." },
+          { "name": "Meera Desai", "role": "Boutique Retail", "quote": "Customers love the look. We finally feel competitive online." }
+        ]
+      },
+      {
+        "type": "cta",
+        "title": "Ready for a landing page that sells?",
+        "subtitle": "Tell us about your business and we will assemble a tailored page fast.",
+        "ctaText": "Start your build",
+        "ctaLink": "#contact"
+      },
+      {
+        "type": "contact",
+        "title": "Contact",
+        "subtitle": "Share your goals and we will craft the right message.",
+        "emailLabel": "Email",
+        "email": "hello@openbiz.example",
+        "phoneLabel": "Phone",
+        "phone": "+91 98765 43210",
+        "ctaText": "Send a message",
+        "ctaLink": "mailto:hello@openbiz.example"
+      }
+    ]
+  },
+  "blog": {
+    "title": "Business growth journal",
+    "subtitle": "Quick reads and playbooks for service and retail businesses.",
+    "posts": [
+      {
+        "slug": "winning-first-impression",
+        "title": "Winning the first impression online",
+        "date": "2026-01-05",
+        "author": "Tara Menon",
+        "excerpt": "How to make visitors trust your business within 10 seconds.",
+        "content": [
+          { "type": "paragraph", "text": "Your website is often the first interaction a customer has with your business. Use a strong headline, a clear call to action, and a short value statement." },
+          { "type": "heading", "text": "Focus on clarity" },
+          { "type": "paragraph", "text": "Highlight the service, the location, and the outcome in one concise sentence. Avoid jargon and keep it human." },
+          { "type": "quote", "text": "Clarity beats cleverness when customers are deciding where to buy." },
+          { "type": "paragraph", "text": "Add testimonials or logos to reinforce trust quickly." }
+        ]
+      },
+      {
+        "slug": "content-ideas-local-business",
+        "title": "Content ideas for local businesses",
+        "date": "2026-01-12",
+        "author": "Kunal Shah",
+        "excerpt": "A repeatable plan to stay visible on search and social.",
+        "content": [
+          { "type": "paragraph", "text": "Rotate between helpful tips, customer stories, and behind-the-scenes posts. Each piece should answer a real question a customer has." },
+          { "type": "heading", "text": "Build a content loop" },
+          { "type": "paragraph", "text": "Publish one tutorial, one customer win, and one offer update per month. Keep your site updated with each new post." }
+        ]
+      },
+      {
+        "slug": "offer-page-that-converts",
+        "title": "Designing an offer page that converts",
+        "date": "2026-01-20",
+        "author": "Priya Dutta",
+        "excerpt": "Structure your page so customers take action fast.",
+        "content": [
+          { "type": "paragraph", "text": "Lead with the transformation, then prove it with specifics and social proof. Make the next step obvious and low friction." },
+          { "type": "heading", "text": "Use contrast" },
+          { "type": "paragraph", "text": "Bold buttons, short forms, and a clear guarantee reduce hesitation." }
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "note": "2026 Openbiz Studio. Crafted for ambitious local businesses."
+  }
+}
